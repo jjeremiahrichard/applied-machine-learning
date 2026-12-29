@@ -1,0 +1,15 @@
+Jeremiah Richard · Hardin-Simmons University · Spring 2026
+
+Data sources
+Spaceship Titanic competition
+https://www.kaggle.com/competitions/spaceship-titanic/data
+Solar Power Generation Data · anikannal
+https://www.kaggle.com/datasets/anikannal/solar-power-generation-data
+Recreational park and camp data · jjeremiahrichard
+https://www.kaggle.com/datasets/jjeremiahrichard/recreational-parkcamp-data
+
+Source and preparation
+Adapted from three original Kaggle notebook exports. Reported results come from their saved outputs. The analyses use NumPy, pandas, scikit-learn, XGBoost, Matplotlib and seaborn.
+
+OpenAI Codex assisted with preparing this repository, rewriting explanatory text and checking recorded results. File listings, repeated data loads, a preliminary unparsed solar join and saved outputs were omitted. Two inspection cells in Spaceship Titanic were moved after model training and submission creation. The original exports remain unchanged.
+The solar train/test comparison now follows the cell that defines best_predictions.
