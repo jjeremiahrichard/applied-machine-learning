@@ -9,7 +9,6 @@ Recreational park and camp data · jjeremiahrichard
 https://www.kaggle.com/datasets/jjeremiahrichard/recreational-parkcamp-data
 
 Source and preparation
-Adapted from three original Kaggle notebook exports. Reported results come from their saved outputs. The analyses use NumPy, pandas, scikit-learn, XGBoost, Matplotlib and seaborn.
+Adapted from three original Kaggle notebook exports. Reported results come from their saved outputs. The current analyses use NumPy, pandas, scikit-learn, XGBoost and Matplotlib. The original solar export also used seaborn.
 
-OpenAI Codex assisted with preparing this repository, rewriting explanatory text and checking recorded results. File listings, repeated data loads, a preliminary unparsed solar join and saved outputs were omitted. Two inspection cells in Spaceship Titanic were moved after model training and submission creation. The original exports remain unchanged.
-The solar train/test comparison now follows the cell that defines best_predictions.
+OpenAI Codex helped prepare the repository, reorganize the notebooks, write the runner and synthetic test, and check the results. The original exports were retained separately. The notebooks now group inspection and modeling steps, remove repeated loads and out-of-order checks, and use explicit feature lists. The solar and campsite plots in the project READMEs come from fresh runs on the original inputs. Spaceship Titanic scores are from the saved export only.
