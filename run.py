@@ -41,7 +41,7 @@ def prepare(project, archive=None):
     with tempfile.TemporaryDirectory(dir=dest) as work:
         if not archive:
             if not dataset:
-                raise ValueError("Download the competition ZIP first. See spaceship-titanic/README.md.")
+                raise ValueError("Download the competition ZIP first.")
             archive = Path(work) / "download.zip"
             url = f"https://api.kaggle.com/v1/datasets/download/{dataset}"
             print(f"Downloading {project} from Kaggle ...", flush=True)
